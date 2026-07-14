@@ -1,0 +1,143 @@
+body {
+    border: 2px solid black;
+    height: 100vh;
+}
+
+section {
+    border-bottom: 2px solid black;
+    background-color: cadetblue;
+}
+main {
+    background: rgb(223, 207, 188);
+}
+footer {
+    border-top: 2px solid black;
+    background-color: rgb(255, 240, 240);
+}
+
+nav {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    flex-direction: row;
+    
+}
+h1, h3 {
+
+  font-family: "Fontdiner Swanky", serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+.styling-word {
+    
+  font-family: "Fontdiner Swanky", serif;
+  font-weight: 400;
+  font-style: normal;
+  
+  margin-top: 0;
+}
+
+a {
+    padding: 5px;
+}
+
+h1, .center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center {
+    margin-top: 100px;
+}
+.h3-margin {
+    margin-left: 100px;
+}
+.icon-text > p{
+    display: inline;
+
+    
+}   
+.box-in-section > p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-in-footer {
+    border: 2px solid black;
+    border-radius: 25px;
+    width: 350px;
+    height: 200px;
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+    line-height: 1.5;
+    letter-spacing: 2px;
+}
+.box-in-footer > .gray-color, .gray-color {
+    color: rgb(185, 178, 178);
+}
+.box-1 {
+    display: grid;
+    justify-content: space-around;
+    align-items: center;
+    grid-auto-flow: column;
+
+}
+
+.main-box {
+    display: grid;
+    grid-auto-flow: column;    
+    
+}
+ul {
+    list-style: none;
+}
+.experience-main ul li a { 
+    padding:0;
+}
+.projects-main > ul > li, .experience-main > ul > li, .education-main{
+    border: 1px solid black;
+    padding: 20px;
+    table-layout: fixed;
+}
+.projects-main {
+    grid-column: 1/2
+}
+
+.experience-main{
+    grid-column: 2/3;
+}
+.education-main{
+   grid-column: 3/4;
+}
+
+.projects-main ul li {
+    border-bottom: hidden;
+}
+.experience-main ul li {
+    border-bottom: hidden;
+
+}
+.education-main {
+    
+}
+.courses-list  {
+    padding: 0;
+}
+
+
+@media screen and (min-width: 768px) {
+    .main-box {
+        display: grid;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .box-in-footer {
+        display: grid;
+        grid-auto-flow: column;
+    }
+}
